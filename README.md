@@ -41,12 +41,11 @@ Python, Pandas, Scikit-Learn, TF-IDF vectorization, and Cosine Similarity.
 
 
 
----> How to run the project:
+# How to run the project:
 1. Install dependencies:
 
 
-
----> Future works:
+# Future works:
 - Add deep-learning recommendations (Neural Collaborative Filtering)
 - Add user-personalized dashboard
 - Deploy API using FastAPI
