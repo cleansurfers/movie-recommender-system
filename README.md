@@ -7,7 +7,7 @@ Python, Pandas, Scikit-Learn, TF-IDF vectorization, and Cosine Similarity.
 
 
 
----> How it works:
+# How it works:
 - The model reads a dataset of movies
 - Converts movie descriptions into TF-IDF vectors
 - Computes cosine similarity between movies
@@ -15,7 +15,7 @@ Python, Pandas, Scikit-Learn, TF-IDF vectorization, and Cosine Similarity.
 
 
 
----> Features:
+# Features:
 1. Content-Based Filtering:
    - Recommends movies based on Genres / Keywords / Movie descriptions / TF-IDF similarity
 2. Collaborative Filtering:
@@ -31,7 +31,7 @@ Python, Pandas, Scikit-Learn, TF-IDF vectorization, and Cosine Similarity.
 
 
 
----> Technology:
+# Technology:
 - Python
 - Pandas
 - Scikit-Learn
